@@ -104,8 +104,8 @@
               <div class="font-en font-bold">50Hz</div>
               <div class="text-[11px] opacity-80">For Usb Port</div>
             </button>
-            <button onclick="setFrequency(1000)" class="px-2.5 py-2 rounded-xl bg-slate-100 hover:bg-red-50 hover:text-red-700 border border-slate-200 text-xs font-semibold transition">
-              <div class="font-en font-bold">1KHz</div>
+            <button onclick="setFrequency(10000)" class="px-2.5 py-2 rounded-xl bg-slate-100 hover:bg-red-50 hover:text-red-700 border border-slate-200 text-xs font-semibold transition">
+              <div class="font-en font-bold">10KHz</div>
               <div class="text-[11px] opacity-80">အသံလှိုင်း</div>
             </button>
             <button onclick="setFrequency(2100000000)" class="px-2.5 py-2 rounded-xl bg-slate-100 hover:bg-red-50 hover:text-red-700 border border-slate-200 text-xs font-semibold transition">
@@ -130,7 +130,7 @@
 
         <div class="flex justify-between text-xs text-slate-400 font-en">
           <span>33 pF (တန်ဖိုးနည်း)</span>
-          <span>100 pF</span>
+          <span>47 nF</span>
           <span>1 µF</span>
           <span>10 µF (တန်ဖိုးများ)</span>
         </div>
@@ -143,9 +143,9 @@
               <div class="font-en font-bold">33pF</div>
               <div class="text-[11px] opacity-80">RF အတွက်</div>
             </button>
-            <button onclick="setCapacitance(100e-12)" class="px-2.5 py-2 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-blue-700 border border-slate-200 text-xs font-semibold transition">
-              <div class="font-en font-bold">100pF</div>
-              <div class="text-[11px] opacity-80">တန်ဖိုးနည်း</div>
+            <button onclick="setCapacitance(47e-9)" class="px-2.5 py-2 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-blue-700 border border-slate-200 text-xs font-semibold transition">
+              <div class="font-en font-bold">47nF</div>
+              <div class="text-[11px] opacity-80">အသံလှိုင်း</div>
             </button>
             <button onclick="setCapacitance(1e-6)" class="px-2.5 py-2 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-blue-700 border border-slate-200 text-xs font-semibold transition">
               <div class="font-en font-bold">1uF</div>
@@ -167,7 +167,7 @@
       </div>
       <ul class="list-disc list-inside space-y-1 text-slate-300">
         <li><strong class="text-white">တန်ဖိုးများသော Capacitor (ဥပမာ- 10 uF, 1 uF):</strong> ခုခံမှု (X<sub>C</sub>) နည်းသဖြင့် <span class="text-amber-300 font-semibold">ကြိမ်နှုန်းနိမ့် (0 Hz / DC, 50 Hz)</span> မှစ၍ ကြိမ်နှုန်းမြင့် AC လှိုင်းများအထိ အလွယ်တကူ ဖြတ်သန်းသွားနိုင်သည်။</li>
-        <li><strong class="text-white">တန်ဖိုးနည်းသော Capacitor (ဥပမာ- 33 pF, 100 pF):</strong> ကြိမ်နှုန်းနိမ့်တွင် ခုခံမှု (X<sub>C</sub>) ကြီးမားသဖြင့် လှိုင်းကို ပိတ်ဆို့ထားပြီး <span class="text-emerald-300 font-semibold">ကြိမ်နှုန်းမြင့် (2100 MHz / RF)</span> AC လှိုင်းများကိုသာ ဖြတ်သန်းခွင့်ပြုသည်။</li>
+        <li><strong class="text-white">တန်ဖိုးနည်းသော Capacitor (ဥပမာ- 33 pF, 47 nF):</strong> ကြိမ်နှုန်းနိမ့်တွင် ခုခံမှု (X<sub>C</sub>) ကြီးမားသဖြင့် လှိုင်းကို ပိတ်ဆို့ထားပြီး <span class="text-emerald-300 font-semibold">ကြိမ်နှုန်းမြင့် (2100 MHz / RF)</span> AC လှိုင်းများကိုသာ ဖြတ်သန်းခွင့်ပြုသည်။</li>
       </ul>
     </footer>
 
